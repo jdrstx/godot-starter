@@ -1,0 +1,30 @@
+; Engine configuration file.
+; Written as text and kept small, so a change to it reads in a diff.
+
+config_version=5
+
+[application]
+
+config/name="Godot Starter"
+config/description="The starter every Caseboard Godot project begins from."
+run/main_scene="res://scenes/sample_2d.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+; The frame check records with the movie writer at this smaller size, which keeps golden frames small and software
+; drawing quick. A trailer recorded at full size sets these back to 0 for that recording.
+window/size/window_width_override.movie=640
+window/size/window_height_override.movie=360
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gdUnit4/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.web="gl_compatibility"

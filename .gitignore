@@ -1,0 +1,6 @@
+# Godot's cache, rebuilt by an import
+.godot/
+# What the commands write
+/build/
+/reports/
+/frames/out/
